@@ -1,0 +1,40 @@
+{
+  "sessions": [
+    {
+      "session_duration": 45.46730375289917,
+      "total_frames": 1014,
+      "drowsy_frames": 236,
+      "drowsiness_percentage": 23.274161735700197,
+      "total_alerts": 10,
+      "current_status": "DROWSY",
+      "session_end": "2025-11-07T23:34:55.083588"
+    },
+    {
+      "session_duration": 71.53784084320068,
+      "total_frames": 1821,
+      "drowsy_frames": 322,
+      "drowsiness_percentage": 17.682591982427237,
+      "total_alerts": 23,
+      "current_status": "AWAKE",
+      "session_end": "2025-11-07T23:38:18.407177"
+    },
+    {
+      "session_duration": 146.74523901939392,
+      "total_frames": 3062,
+      "drowsy_frames": 1499,
+      "drowsiness_percentage": 48.95493141737426,
+      "total_alerts": 63,
+      "current_status": "AWAKE",
+      "session_end": "2025-11-10T08:41:19.080547"
+    },
+    {
+      "session_duration": 42.24489641189575,
+      "total_frames": 978,
+      "drowsy_frames": 147,
+      "drowsiness_percentage": 15.030674846625766,
+      "total_alerts": 68,
+      "current_status": "AWAKE",
+      "session_end": "2025-11-12T14:39:34.338232"
+    }
+  ]
+}

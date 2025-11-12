@@ -1,0 +1,344 @@
+{
+  "alerts": [
+    {
+      "timestamp": "2025-11-07T23:34:17.152344",
+      "alert_number": 1,
+      "session_duration": 7.536059856414795
+    },
+    {
+      "timestamp": "2025-11-07T23:34:19.755439",
+      "alert_number": 2,
+      "session_duration": 10.139155387878418
+    },
+    {
+      "timestamp": "2025-11-07T23:34:21.755766",
+      "alert_number": 3,
+      "session_duration": 12.139481544494629
+    },
+    {
+      "timestamp": "2025-11-07T23:34:26.615265",
+      "alert_number": 4,
+      "session_duration": 16.9989812374115
+    },
+    {
+      "timestamp": "2025-11-07T23:34:33.847664",
+      "alert_number": 5,
+      "session_duration": 24.231380224227905
+    },
+    {
+      "timestamp": "2025-11-07T23:34:38.807205",
+      "alert_number": 6,
+      "session_duration": 29.19092082977295
+    },
+    {
+      "timestamp": "2025-11-07T23:34:40.835402",
+      "alert_number": 7,
+      "session_duration": 31.219118118286133
+    },
+    {
+      "timestamp": "2025-11-07T23:34:42.849050",
+      "alert_number": 8,
+      "session_duration": 33.23276662826538
+    },
+    {
+      "timestamp": "2025-11-07T23:34:51.284793",
+      "alert_number": 9,
+      "session_duration": 41.66850924491882
+    },
+    {
+      "timestamp": "2025-11-07T23:34:53.303469",
+      "alert_number": 10,
+      "session_duration": 43.687185525894165
+    },
+    {
+      "timestamp": "2025-11-07T23:37:11.130904",
+      "alert_number": 1,
+      "session_duration": 4.261568069458008
+    },
+    {
+      "timestamp": "2025-11-07T23:37:21.254836",
+      "alert_number": 2,
+      "session_duration": 14.385499715805054
+    },
+    {
+      "timestamp": "2025-11-07T23:37:23.254347",
+      "alert_number": 3,
+      "session_duration": 16.385010719299316
+    },
+    {
+      "timestamp": "2025-11-07T23:37:25.260720",
+      "alert_number": 4,
+      "session_duration": 18.39138436317444
+    },
+    {
+      "timestamp": "2025-11-07T23:37:27.267506",
+      "alert_number": 5,
+      "session_duration": 20.39816951751709
+    },
+    {
+      "timestamp": "2025-11-07T23:37:31.460585",
+      "alert_number": 6,
+      "session_duration": 24.591248750686646
+    },
+    {
+      "timestamp": "2025-11-07T23:37:36.595432",
+      "alert_number": 7,
+      "session_duration": 29.726096153259277
+    },
+    {
+      "timestamp": "2025-11-07T23:37:38.578336",
+      "alert_number": 8,
+      "session_duration": 31.708999395370483
+    },
+    {
+      "timestamp": "2025-11-07T23:37:40.597343",
+      "alert_number": 9,
+      "session_duration": 33.72800636291504
+    },
+    {
+      "timestamp": "2025-11-07T23:37:59.706210",
+      "alert_number": 10,
+      "session_duration": 52.83687376976013
+    },
+    {
+      "timestamp": "2025-11-07T23:38:01.736502",
+      "alert_number": 11,
+      "session_duration": 54.8671658039093
+    },
+    {
+      "timestamp": "2025-11-07T23:38:08.329923",
+      "alert_number": 12,
+      "session_duration": 61.46058678627014
+    },
+    {
+      "timestamp": "2025-11-07T23:38:10.559415",
+      "alert_number": 13,
+      "session_duration": 63.69007897377014
+    },
+    {
+      "timestamp": "2025-11-10T08:38:57.073931",
+      "alert_number": 1,
+      "session_duration": 4.738622665405273
+    },
+    {
+      "timestamp": "2025-11-10T08:38:59.102294",
+      "alert_number": 2,
+      "session_duration": 6.766986131668091
+    },
+    {
+      "timestamp": "2025-11-10T08:39:01.122429",
+      "alert_number": 3,
+      "session_duration": 8.787121057510376
+    },
+    {
+      "timestamp": "2025-11-10T08:39:03.162336",
+      "alert_number": 4,
+      "session_duration": 10.827028036117554
+    },
+    {
+      "timestamp": "2025-11-10T08:39:05.173100",
+      "alert_number": 5,
+      "session_duration": 12.83779239654541
+    },
+    {
+      "timestamp": "2025-11-10T08:39:07.177682",
+      "alert_number": 6,
+      "session_duration": 14.842373609542847
+    },
+    {
+      "timestamp": "2025-11-10T08:39:09.187145",
+      "alert_number": 7,
+      "session_duration": 16.851837158203125
+    },
+    {
+      "timestamp": "2025-11-10T08:39:11.199181",
+      "alert_number": 8,
+      "session_duration": 18.86387300491333
+    },
+    {
+      "timestamp": "2025-11-10T08:39:13.227928",
+      "alert_number": 9,
+      "session_duration": 20.89262056350708
+    },
+    {
+      "timestamp": "2025-11-10T08:39:15.254324",
+      "alert_number": 10,
+      "session_duration": 22.919015884399414
+    },
+    {
+      "timestamp": "2025-11-10T08:39:17.249097",
+      "alert_number": 11,
+      "session_duration": 24.91378951072693
+    },
+    {
+      "timestamp": "2025-11-10T08:39:19.265433",
+      "alert_number": 12,
+      "session_duration": 26.93012523651123
+    },
+    {
+      "timestamp": "2025-11-10T08:39:21.283756",
+      "alert_number": 13,
+      "session_duration": 28.948447942733765
+    },
+    {
+      "timestamp": "2025-11-10T08:39:23.316504",
+      "alert_number": 14,
+      "session_duration": 30.98119568824768
+    },
+    {
+      "timestamp": "2025-11-10T08:39:25.333270",
+      "alert_number": 15,
+      "session_duration": 32.99796199798584
+    },
+    {
+      "timestamp": "2025-11-10T08:39:27.327403",
+      "alert_number": 16,
+      "session_duration": 34.99209523200989
+    },
+    {
+      "timestamp": "2025-11-10T08:39:29.348907",
+      "alert_number": 17,
+      "session_duration": 37.013599157333374
+    },
+    {
+      "timestamp": "2025-11-10T08:39:31.955528",
+      "alert_number": 18,
+      "session_duration": 39.62022042274475
+    },
+    {
+      "timestamp": "2025-11-10T08:39:34.187288",
+      "alert_number": 19,
+      "session_duration": 41.851980447769165
+    },
+    {
+      "timestamp": "2025-11-10T08:39:36.213462",
+      "alert_number": 20,
+      "session_duration": 43.87815451622009
+    },
+    {
+      "timestamp": "2025-11-10T08:39:38.217374",
+      "alert_number": 21,
+      "session_duration": 45.88206672668457
+    },
+    {
+      "timestamp": "2025-11-10T08:39:40.228111",
+      "alert_number": 22,
+      "session_duration": 47.892802715301514
+    },
+    {
+      "timestamp": "2025-11-10T08:39:42.224838",
+      "alert_number": 23,
+      "session_duration": 49.88952994346619
+    },
+    {
+      "timestamp": "2025-11-10T08:39:44.240303",
+      "alert_number": 24,
+      "session_duration": 51.90499544143677
+    },
+    {
+      "timestamp": "2025-11-10T08:39:46.260859",
+      "alert_number": 25,
+      "session_duration": 53.92555117607117
+    },
+    {
+      "timestamp": "2025-11-10T08:39:48.260025",
+      "alert_number": 26,
+      "session_duration": 55.92471718788147
+    },
+    {
+      "timestamp": "2025-11-10T08:39:50.275156",
+      "alert_number": 27,
+      "session_duration": 57.93984794616699
+    },
+    {
+      "timestamp": "2025-11-10T08:39:52.272588",
+      "alert_number": 28,
+      "session_duration": 59.93727970123291
+    },
+    {
+      "timestamp": "2025-11-10T08:39:54.290681",
+      "alert_number": 29,
+      "session_duration": 61.95537328720093
+    },
+    {
+      "timestamp": "2025-11-10T08:39:56.323498",
+      "alert_number": 30,
+      "session_duration": 63.988189935684204
+    },
+    {
+      "timestamp": "2025-11-10T08:39:58.342918",
+      "alert_number": 31,
+      "session_duration": 66.00761008262634
+    },
+    {
+      "timestamp": "2025-11-10T08:40:00.350287",
+      "alert_number": 32,
+      "session_duration": 68.0149793624878
+    },
+    {
+      "timestamp": "2025-11-10T08:40:02.387556",
+      "alert_number": 33,
+      "session_duration": 70.05224800109863
+    },
+    {
+      "timestamp": "2025-11-10T08:40:06.298341",
+      "alert_number": 34,
+      "session_duration": 73.96303272247314
+    },
+    {
+      "timestamp": "2025-11-10T08:40:08.687165",
+      "alert_number": 35,
+      "session_duration": 76.35185694694519
+    },
+    {
+      "timestamp": "2025-11-10T08:40:15.673764",
+      "alert_number": 36,
+      "session_duration": 83.33845615386963
+    },
+    {
+      "timestamp": "2025-11-10T08:40:19.118235",
+      "alert_number": 37,
+      "session_duration": 86.78292655944824
+    },
+    {
+      "timestamp": "2025-11-10T08:40:23.941230",
+      "alert_number": 38,
+      "session_duration": 91.6059217453003
+    },
+    {
+      "timestamp": "2025-11-10T08:40:26.400608",
+      "alert_number": 39,
+      "session_duration": 94.06529998779297
+    },
+    {
+      "timestamp": "2025-11-10T08:41:08.278601",
+      "alert_number": 40,
+      "session_duration": 135.943293094635
+    },
+    {
+      "timestamp": "2025-11-10T08:42:18.592546",
+      "alert_number": 1,
+      "session_duration": 12.213421106338501
+    },
+    {
+      "timestamp": "2025-11-12T14:39:07.000539",
+      "alert_number": 1,
+      "session_duration": 14.907203912734985
+    },
+    {
+      "timestamp": "2025-11-12T14:39:17.140238",
+      "alert_number": 2,
+      "session_duration": 25.046902656555176
+    },
+    {
+      "timestamp": "2025-11-12T14:39:19.172491",
+      "alert_number": 3,
+      "session_duration": 27.079155683517456
+    },
+    {
+      "timestamp": "2025-11-12T14:39:21.204351",
+      "alert_number": 4,
+      "session_duration": 29.111015796661377
+    }
+  ]
+}
